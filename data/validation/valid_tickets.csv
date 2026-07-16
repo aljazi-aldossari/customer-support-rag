@@ -1,0 +1,21 @@
+ticket_id,customer_name,issue,priority,status
+1001,Sarah Johnson,Unable to reset password,High,Open
+1002,Michael Chen,Order delivered to wrong address,Medium,In Progress
+1003,Emily Davis,App crashes on login,High,Open
+1004,David Martinez,Requesting refund for damaged item,Medium,Resolved
+1005,Jessica Brown,Billing charged twice this month,High,In Progress
+1006,James Wilson,Question about subscription plans,Low,Closed
+1007,Amanda Taylor,Product not as described,Medium,Open
+1008,Robert Anderson,Cannot update payment method,Medium,Resolved
+1009,Lisa Thomas,Package marked delivered but not received,High,Open
+1010,Christopher Lee,Feature request for dark mode,Low,Closed
+1011,Michelle Harris,Login page not loading,High,In Progress
+1012,Daniel Clark,Discount code not working,Low,Resolved
+1013,Ashley Lewis,Account locked after failed attempts,High,Open
+1014,Matthew Walker,Slow shipping on recent order,Medium,In Progress
+1015,Nicole Young,Duplicate charge on invoice,High,Resolved
+1016,Kevin Hall,Need help exporting data,Low,Closed
+1017,Rachel Allen,Item out of stock after purchase,Medium,Open
+1018,Brian King,Password reset email not received,Medium,In Progress
+1019,Stephanie Wright,Warranty claim for defective unit,High,Resolved
+1020,Justin Scott,General inquiry about return policy,Low,Closed

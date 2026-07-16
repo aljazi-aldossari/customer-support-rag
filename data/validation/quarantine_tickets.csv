@@ -1,0 +1,4 @@
+ticket_id,customer_name,issue,priority,status
+1021,,Unable to login,High,Open
+ABC123,John Smith,Payment failed,Medium,Open
+1023,Sara Ali,App not working,Urgent,Pending

@@ -19,3 +19,6 @@ ticket_id,customer_name,issue,priority,status
 1018,Brian King,Password reset email not received,Medium,In Progress
 1019,Stephanie Wright,Warranty claim for defective unit,High,Resolved
 1020,Justin Scott,General inquiry about return policy,Low,Closed
+1021,,Unable to login,High,Open
+ABC123,John Smith,Payment failed,Medium,Open
+1023,Sara Ali,App not working,Urgent,Pending

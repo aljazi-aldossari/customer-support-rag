@@ -1,0 +1,4 @@
+ticket_id,customer_name,issue,priority,status,rejection_reason
+1021,,Unable to login,High,Open,Missing value in field: customer_name
+ABC123,John Smith,Payment failed,Medium,Open,ticket_id must be numeric
+1023,Sara Ali,App not working,Urgent,Pending,Invalid priority: Urgent
