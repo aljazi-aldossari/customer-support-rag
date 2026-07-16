@@ -1,0 +1,7 @@
+
+pandas
+great_expectations
+qdrant-client
+langchain
+sentence-transformers
+python-dotenv
